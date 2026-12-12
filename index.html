@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piñatopia | Haz de cada celebración un mundo de diversión</title>
+
+    <!-- Ícono de la pestaña del navegador (Favicon) -->
+    <link rel="icon" type="image/webp" href="assets/img/pinatopia-logo-2.webp">
+
+    <!-- Vista previa para WhatsApp, Instagram y redes sociales (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Piñatopia">
+    <meta property="og:url" content="https://piñatopia.com/">
+    <meta property="og:title" content="Piñatopia | Piñatas, Toppers y Decoración Personalizada">
+    <meta property="og:description"
+        content="Piñatas temáticas, toppers y guirnaldas hechas a medida para tus celebraciones. ¡Cotiza tu diseño por WhatsApp!">
+    <meta property="og:image" content="https://xn--piatopia-e3a.com/assets/img/redes.png">
+    <meta property="og:image:width" content="800">
+    <meta property="og:image:height" content="800">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fuentes redondeadas similares al diseño de Piñatopia -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Conexión con nuestra hoja de estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body id="top">
+
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <header class="navbar">
+        <div class="container navbar-content">
+
+            <!-- Logo a la izquierda -->
+            <a href="#" class="eslogan">
+                <img src="assets/img/eslogan.webp" alt="Eslogan de Piñatopia">
+            </a>
+
+            <!-- Enlaces del menú -->
+            <nav class="nav-links" id="nav-links">
+                <a href="#productos">Explora productos</a>
+                <a href="#universo">Nuestro universo</a>
+                <a href="#como-pedir">Cómo pedir</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#contacto" class="nav-mobile-cta">¡Quiero celebrar! ✦</a>
+            </nav>
+
+            <!-- Botón principal + botón hamburguesa para móvil -->
+            <div class="nav-actions">
+                <a href="#contacto" class="btn-cta">¡Quiero celebrar! ✦</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL DE LA PÁGINA -->
+    <main>
+
+        <!-- SECCIÓN 1: PORTADA (HERO) -->
+        <section class="hero">
+            <div class="container hero-grid">
+
+                <!-- Columna izquierda: textos y botones -->
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        BIENVENIDO A OTRO UNIVERSO
+                    </div>
+
+                    <h1>
+                        Donde cada fiesta se vuelve <span class="text-yellow">mágica.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Viaja a Piñatopia, un mundo lleno de color, imaginación y planetas de diversión.
+                        Creamos detalles especiales para que tus celebraciones sean inolvidables.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#productos" class="btn-cta">Explorar el universo ↗</a>
+                        <a href="#contacto" class="btn-secondary">Crear mi celebración +</a>
+                    </div>
+
+                    <div class="hero-tagline">
+                        <span class="tagline-icon">✨</span>
+                        <div>
+                            <strong>Toppers · Piñatas · Guirnaldas</strong>
+                            <span>Pequeños detalles, grandes momentos.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: mascota -->
+                <div class="hero-image">
+                    <img src="assets/img/pinatopia-logo-2.webp" alt="" class="mascota-fondo">
+                    <img src="assets/img/pinatopia-logo-2.webp" alt="Mascota de Piñatopia" class="mascota-principal">
+                </div>
+
+            </div>
+
+            <p class="scroll-hint">DESLIZA PARA EXPLORAR ↓</p>
+        </section>
+
+        <!-- CINTA AMARILLA ANIMADA -->
+        <div class="marquee-bar">
+            <!-- Grupo 1 -->
+            <div class="marquee-group">
+                <span>TOPPERS PERSONALIZADOS</span>
+                <span class="star">✦</span>
+                <span>PIÑATAS QUE SORPRENDEN</span>
+                <span class="star">✦</span>
+                <span>GUIRNALDAS Y DECORACIÓN</span>
+                <span class="star">✦</span>
+                <span>UN UNIVERSO DE DIVERSIÓN</span>
+                <span class="star">✦</span>
+                <span>TOPPERS PERSONALIZADOS</span>
+                <span class="star">✦</span>
+                <span>PIÑATAS QUE SORPRENDEN</span>
+                <span class="star">✦</span>
+                <span>GUIRNALDAS Y DECORACIÓN</span>
+                <span class="star">✦</span>
+                <span>UN UNIVERSO DE DIVERSIÓN</span>
+                <span class="star">✦</span>
+            </div>
+
+            <!-- Grupo 2 (clon exacto que entra justo detrás del Grupo 1) -->
+            <div class="marquee-group" aria-hidden="true">
+                <span>TOPPERS PERSONALIZADOS</span>
+                <span class="star">✦</span>
+                <span>PIÑATAS QUE SORPRENDEN</span>
+                <span class="star">✦</span>
+                <span>GUIRNALDAS Y DECORACIÓN</span>
+                <span class="star">✦</span>
+                <span>UN UNIVERSO DE DIVERSIÓN</span>
+                <span class="star">✦</span>
+                <span>TOPPERS PERSONALIZADOS</span>
+                <span class="star">✦</span>
+                <span>PIÑATAS QUE SORPRENDEN</span>
+                <span class="star">✦</span>
+                <span>GUIRNALDAS Y DECORACIÓN</span>
+                <span class="star">✦</span>
+                <span>UN UNIVERSO DE DIVERSIÓN</span>
+                <span class="star">✦</span>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2: EXPLORA NUESTROS PLANETAS -->
+        <section id="productos" class="planets-section">
+            <div class="container">
+
+                <!-- Encabezado centrado de la sección -->
+                <div class="section-header">
+                    <span class="section-eyebrow">TU PRÓXIMA AVENTURA COMIENZA AQUÍ</span>
+                    <h2>Explora nuestros planetas</h2>
+                    <p>
+                        Cada planeta tiene una sorpresa distinta. Encuentra los detalles que harán
+                        que tu celebración tenga una personalidad única.
+                    </p>
+                </div>
+
+                <!-- Cuadrícula de 4 tarjetas -->
+                <div class="planets-grid">
+
+                    <!-- Tarjeta 1: Piñatas -->
+                    <article class="planet-card">
+                        <div class="planet-media bg-pink">
+                            <span class="planet-badge">PLANETA 01</span>
+                            <img src="assets/img/pinatas.webp" alt="Piñatas temáticas">
+                        </div>
+                        <div class="planet-body">
+                            <h3>Piñatas temáticas</h3>
+                            <p>Personajes, formas y colores para convertir el momento de romper la piñata en pura
+                                emoción.</p>
+                            <!-- <a href="#contacto" class="planet-link">Explorar piñatas →</a> -->
+                            <a href="#galeria" class="planet-link" data-categoria="pinatas">Explorar piñatas →</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 2: Toppers -->
+                    <article class="planet-card">
+                        <div class="planet-media bg-cyan">
+                            <span class="planet-badge">PLANETA 02</span>
+                            <img src="assets/img/toppers.webp" alt="Toppers personalizados">
+                        </div>
+                        <div class="planet-body">
+                            <h3>Toppers personalizados</h3>
+                            <p>Un toque especial para ponerle nombre, color y mucha personalidad a tu torta.</p>
+                            <!-- <a href="#contacto" class="planet-link">Explorar toppers →</a> -->
+                            <a href="#galeria" class="planet-link" data-categoria="toppers">Explorar toppers →</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 3: Guirnaldas -->
+                    <article class="planet-card">
+                        <div class="planet-media bg-yellow">
+                            <span class="planet-badge">PLANETA 03</span>
+                            <img src="assets/img/guirnalda.webp" alt="Guirnaldas decorativas">
+                        </div>
+                        <div class="planet-body">
+                            <h3>Guirnaldas</h3>
+                            <p>Color y movimiento para vestir tu espacio y llenar cada rincón de alegría.</p>
+                            <!-- <a href="#contacto" class="planet-link">Explorar guirnaldas →</a> -->
+                            <a href="#galeria" class="planet-link" data-categoria="guirnaldas">Explorar guirnaldas →</a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 4: Kits / Decoración -->
+                    <article class="planet-card">
+                        <div class="planet-media bg-purple">
+                            <span class="planet-badge">PLANETA 04</span>
+                            <img src="assets/img/kits.webp" alt="Decoración para fiestas">
+                        </div>
+                        <div class="planet-body">
+                            <h3>Decoración para fiestas</h3>
+                            <p>Detalles que se conectan para crear un mundo de celebración a tu manera.</p>
+                            <!-- <a href="#contacto" class="planet-link">Explorar decoración →</a> -->
+                            <a href="#contacto" class="planet-link" data-planeta-contacto="true">Cotizar decoración
+                                →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: GALERÍA DE TRABAJOS REALES -->
+        <section id="galeria" class="gallery-section hidden">
+            <div class="container">
+
+                <div class="gallery-top-bar">
+                    <button type="button" class="close-gallery-btn" id="close-gallery">
+                        ✕ Cerrar galería
+                    </button>
+                </div>
+
+                <div class="section-header">
+                    <span class="section-eyebrow">HECHO CON AMOR Y DETALLE</span>
+                    <h2>Creaciones de nuestro universo</h2>
+                    <p>
+                        Desliza para explorar nuestros diseños personalizados y haz clic en cualquier
+                        foto para verla en detalle.
+                    </p>
+                </div>
+
+                <!-- Botones de categoría (sin "Todos", con "Piñatas" activo por defecto) -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="pinatas">Piñatas</button>
+                    <button class="filter-btn" data-filter="toppers">Toppers</button>
+                    <button class="filter-btn" data-filter="guirnaldas">Guirnaldas</button>
+                </div>
+
+                <!-- Carrusel horizontal con botones laterales -->
+                <div class="gallery-carousel">
+                    <button class="carousel-btn prev" id="gallery-prev" aria-label="Anterior">‹</button>
+
+                    <div class="gallery-track" id="gallery-track">
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-bautizo-1.webp"
+                                alt="Piñata personalizada de niña para bautizo" loading="lazy" decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Bautizo y Primera Comunión</h3>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-bautizo-2.webp" alt="Piñata de angelito para bautizo"
+                                loading="lazy" decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Angelito de Bautizo</h3>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-dino.webp" alt="Piñata de dinosaurio triceratops"
+                                loading="lazy" decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Dinosaurio Triceratops</h3>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-mario-frontal.webp" alt="Piñata de Mario Bros"
+                                loading="lazy" decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Mario Bros</h3>
+                            </div>
+                        </article>
+
+                        <!-- <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-mario-trasera.webp"
+                                alt="Piñata de Mario Bros vista trasera">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Mario Bros (Acabado trasero)</h3>
+                            </div>
+                        </article> -->
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-mike.webp" alt="Piñata de Mike Wazowski" loading="lazy"
+                                decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Mike Wazowski</h3>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-sullivan.webp" alt="Piñata de James Sullivan"
+                                loading="lazy" decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>James Sullivan</h3>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-minnie.webp" alt="Piñata de Minnie Mouse" loading="lazy"
+                                decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Minnie Mouse</h3>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-pikachu.webp" alt="Piñata de Pikachu" loading="lazy"
+                                decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Pikachu</h3>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-rumi-frontal.webp" alt="Piñata de Rumi" loading="lazy"
+                                decoding="async">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Rumi</h3>
+                            </div>
+                        </article>
+
+                        <!-- <article class="gallery-item" data-category="pinatas">
+                            <img src="assets/img/galeria/pinata-rumi-trasera.webp" alt="Piñata de Rumi vista trasera">
+                            <div class="gallery-overlay">
+                                <span class="gallery-tag">Piñatas</span>
+                                <h3>Rumi (Detalle de trenza)</h3>
+                            </div>
+                        </article> -->
+
+                    </div>
+
+                    <button class="carousel-btn next" id="gallery-next" aria-label="Siguiente">›</button>
+                </div>
+
+                <!-- Mensaje automático mientras agregas fotos de Toppers o Guirnaldas -->
+                <p class="gallery-empty hidden" id="gallery-empty">
+                    ¡Muy pronto subiremos fotos de esta categoría! Mientras tanto, cuéntanos tu idea en el formulario de
+                    abajo ✨
+                </p>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: NUESTRO UNIVERSO -->
+        <section id="universo" class="universe-section">
+            <div class="container universe-grid">
+
+                <!-- Columna izquierda: tarjeta morada inclinada con el emblema -->
+                <div class="universe-visual">
+                    <div class="universe-card">
+                        <span class="deco-star star-yellow">✦</span>
+                        <img src="assets/img/pinatopia-logo-1.webp" alt="Universo Piñatopia">
+                        <span class="deco-star star-cyan">✦</span>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: historia y 3 pilares -->
+                <div class="universe-content">
+                    <span class="section-eyebrow">MÁS QUE UNA MARCA, UN MUNDO</span>
+                    <h2>Un universo donde la imaginación no tiene límites.</h2>
+                    <p class="universe-lead">
+                        En Piñatopia creemos que cada celebración merece sentirse especial. Por eso
+                        nuestro mundo está hecho de planetas inspirados en piñatas: llenos de color,
+                        fantasía y pequeños detalles que despiertan sonrisas.
+                    </p>
+
+                    <!-- Lista de 3 pilares -->
+                    <div class="universe-features">
+
+                        <div class="feature-item">
+                            <div class="feature-icon">🌈</div>
+                            <div>
+                                <h3>Color en cada detalle</h3>
+                                <p>Diseños alegres que hacen que cada celebración tenga su propio universo.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">🪐</div>
+                            <div>
+                                <h3>Personalizado para ti</h3>
+                                <p>Ideas que toman forma según tu temática, tus gustos y esa ocasión especial.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">✨</div>
+                            <div>
+                                <h3>Momentos para recordar</h3>
+                                <p>Creemos en la magia de los detalles y en la alegría de celebrar juntos.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: CÓMO PEDIR -->
+        <section id="como-pedir" class="steps-section">
+            <div class="container">
+
+                <!-- Reutilizamos la clase section-header del Paso 3 -->
+                <div class="section-header">
+                    <span class="section-eyebrow">TU AVENTURA EN TRES PASOS</span>
+                    <h2>¡Pedir es así de fácil!</h2>
+                    <p>
+                        Cuéntanos qué estás imaginando y empecemos a darle vida a tu celebración.
+                    </p>
+                </div>
+
+                <!-- Cuadrícula de 3 tarjetas -->
+                <div class="steps-grid">
+
+                    <!-- Paso 01 -->
+                    <article class="step-card step-yellow">
+                        <div class="step-top">
+                            <span class="step-number">01</span>
+                            <span class="step-icon">🪐</span>
+                        </div>
+                        <h3>Elige tu planeta</h3>
+                        <p>
+                            Explora los productos y dinos qué necesitas para tu fiesta: toppers,
+                            piñata, guirnalda o decoración.
+                        </p>
+                    </article>
+
+                    <!-- Paso 02 -->
+                    <article class="step-card step-cyan">
+                        <div class="step-top">
+                            <span class="step-number">02</span>
+                            <span class="step-icon">🎨</span>
+                        </div>
+                        <h3>Cuéntanos tu idea</h3>
+                        <p>
+                            Compártenos la temática, los colores, el nombre y los detalles para
+                            personalizar tu pedido.
+                        </p>
+                    </article>
+
+                    <!-- Paso 03 -->
+                    <article class="step-card step-pink">
+                        <div class="step-top">
+                            <span class="step-number">03</span>
+                            <span class="step-icon">🎉</span>
+                        </div>
+                        <h3>¡A celebrar!</h3>
+                        <p>
+                            Revisamos contigo los detalles y coordinamos el pedido para que tu
+                            celebración despegue.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: FRANJA LLAMADO A LA ACCIÓN -->
+        <section class="cta-banner">
+            <div class="container cta-banner-content">
+                <div class="cta-banner-text">
+                    <h2>Tu celebración merece su propio universo.</h2>
+                    <p>
+                        Imagina, combina y crea. En Piñatopia estamos listos para ayudarte a
+                        convertir tu idea en un momento inolvidable.
+                    </p>
+                </div>
+                <a href="#contacto" class="btn-cta">¡Hagamos magia! ✦</a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6: CONTACTO Y FORMULARIO -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-eyebrow">DESPEGA CON NOSOTROS</span>
+                    <h2>Cuéntanos qué vamos a celebrar</h2>
+                    <p>Déjanos los detalles de tu idea y prepara tu viaje al mundo de Piñatopia.</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <!-- Tarjeta morada de bienvenida a la izquierda -->
+                    <div class="contact-info-card">
+                        <h3>¡Hola, explorador/a!</h3>
+                        <p>
+                            Nos encantará conocer tu idea. Cuéntanos qué producto buscas, cuál es la
+                            temática y para cuándo lo necesitas. Así podremos orientarte mejor.
+                        </p>
+                        <div class="contact-pill">
+                            ✦ Haz de cada celebración un momento de diversión.
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta blanca con el formulario a la derecha -->
+                    <div class="contact-form-card">
+                        <form id="whatsapp-form" class="form-grid">
+
+                            <div class="form-group">
+                                <label for="nombre">Tu nombre</label>
+                                <input type="text" id="nombre" maxlength="50" placeholder="¿Cómo te llamas?" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="producto">¿Qué te gustaría?</label>
+                                <select id="producto" required>
+                                    <option value="" disabled selected>Selecciona un producto</option>
+                                    <option value="Toppers personalizados">Toppers personalizados</option>
+                                    <option value="Piñatas temáticas">Piñatas temáticas</option>
+                                    <option value="Guirnaldas">Guirnaldas</option>
+                                    <option value="Decoración para fiestas">Decoración para fiestas</option>
+                                    <option value="Combo / Varios productos">Combo / Varios productos</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="fecha">Fecha de tu celebración</label>
+                                <input type="date" id="fecha">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="tematica">Temática o personaje</label>
+                                <input type="text" id="tematica" maxlength="80" placeholder="Ej. espacio, princesas...">
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="detalles">Cuéntanos un poquito más</label>
+                                <textarea id="detalles" maxlength="500" rows="3"
+                                    placeholder="Colores, cantidades, nombre, medidas o cualquier detalle..."></textarea>
+                            </div>
+
+                            <div class="full-width">
+                                <button type="submit" class="btn-whatsapp">
+                                    Enviar cotización por WhatsApp
+                                </button>
+                                <p class="form-note">
+                                    Al enviar, se abrirá WhatsApp con tu mensaje listo para revisar. No se envía nada
+                                    automáticamente.
+                                </p>
+                            </div>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <!-- Logo a la izquierda -->
+            <a href="#top" class="footer-logo">
+                <img src="assets/img/eslogan.webp" alt="Logo de Piñatopia">
+            </a>
+
+            <!-- Redes sociales en el centro -->
+            <div class="social-links">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/pinatopiaoficial?fqnt=MXZ3b2FwZXlpbWFjZw==" target="_blank"
+                    rel="noopener noreferrer" class="social-btn" aria-label="Instagram de Piñatopia">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="social-btn"
+                    aria-label="TikTok de Piñatopia">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                    </svg>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn"
+                    aria-label="Facebook de Piñatopia">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Derechos y enlace para volver arriba a la derecha -->
+            <div class="footer-right">
+                <span>© 2026 Piñatopia · Hecho con imaginación</span>
+                <a href="#top" class="back-to-top">↑ Volver arriba</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- VENTANA EMERGENTE (LIGHTBOX) PARA AMPLIAR FOTOS -->
+    <div class="lightbox" id="lightbox-modal" inert>
+        <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar imagen">✕</button>
+        <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Imagen anterior">‹</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+            <span class="lightbox-counter" id="lightbox-counter"></span>
+        </div>
+        <button class="lightbox-nav next" id="lightbox-next" aria-label="Siguiente imagen">›</button>
+    </div>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://api.whatsapp.com/send?phone=573224201589&text=%C2%A1Hola%20Pi%C3%B1atopia!%20Me%20gustar%C3%ADa%20cotizar%20un%20dise%C3%B1o%20personalizado."
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Escribir a Piñatopia por WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z" />
+        </svg>
+        <span class="whatsapp-tooltip">¡Escríbenos!</span>
+    </a>
+
+    <!-- Conexión con nuestro archivo JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
